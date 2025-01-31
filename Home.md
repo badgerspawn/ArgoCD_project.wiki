@@ -23,10 +23,10 @@ GitOps provides a number of benefits, including:
 
 ## **What is Argo CD?**
 
-> [!INFO]
+> [!NOTE]
+> Argo CD is a continuous delivery tool that follows the GitOps paradigm. It uses a Git repository as the single source of truth for application configuration and automates the deployment of applications to Kubernetes clusters.
 > ![argologo](https://github.com/user-attachments/assets/f24039ca-fed3-4d59-840d-7515a4fecded)
 
-> Argo CD is a continuous delivery tool that follows the GitOps paradigm. It uses a Git repository as the single source of truth for application configuration and automates the deployment of applications to Kubernetes clusters.
 
 Here's how Argo CD works:
 
@@ -40,7 +40,7 @@ Argo CD provides a number of features, including:
 - **Automated deployment**: Argo CD automates the deployment of applications to Kubernetes clusters.
 - **Rollbacks**: Argo CD provides automated rollbacks, making it easy to revert to a previous version of an application if something goes wrong.
 
-> [!INFO]
+> [!TIP]
 > In configuration management, "declarative" means defining the desired state of a system, specifying "what" you want to achieve, while "imperative" means explicitly instructing the system on how to reach that state
 
 ## **Comparison to** [Flux](https://github.com/fluxcd/flux)
