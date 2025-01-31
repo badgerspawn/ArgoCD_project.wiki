@@ -5,8 +5,7 @@
 Argo CD is a declarative, continuous delivery tool for Kubernetes applications. It follows the GitOps paradigm, which emphasizes the use of Git as a single source of truth for infrastructure and application configuration. In this page, we'll explore what GitOps is, how Argo CD works, and how it compares to other tools like [Flux](https://github.com/fluxcd/flux) .
 
 ## **What is GitOps?**
-
-![GitOps-in-a-nutshell-768x307.png](./attachments/GitOps-in-a-nutshell-768x307.png)
+![GitOps-in-a-nutshell-768x307](https://github.com/user-attachments/assets/3b2205bb-6da4-48a8-bcfd-aa409f270c74)
 
 GitOps is a set of practices that uses Git as the single source of truth for infrastructure and application configuration. It emphasizes the use of version control, automated testing, and continuous delivery to manage and deploy applications. The core principles of GitOps are:
 
@@ -25,7 +24,8 @@ GitOps provides a number of benefits, including:
 ## **What is Argo CD?**
 
 > [!INFO]
-> ![argologo.png](./attachments/argologo.png)
+> ![argologo](https://github.com/user-attachments/assets/f24039ca-fed3-4d59-840d-7515a4fecded)
+
 > Argo CD is a continuous delivery tool that follows the GitOps paradigm. It uses a Git repository as the single source of truth for application configuration and automates the deployment of applications to Kubernetes clusters.
 
 Here's how Argo CD works:
@@ -55,7 +55,8 @@ Argo CD provides a number of features, including:
 
 Here is a high-level overview of the Argo CD system architecture:
 
-![0_WIw4EzeaPs_dHkjY.webp](./attachments/0_WIw4EzeaPs_dHkjY.webp)
+![0_WIw4EzeaPs_dHkjY](https://github.com/user-attachments/assets/5837d46c-6ea3-4717-b8b8-f71b3bd1d499)
+
 
 ## **Typical Setup**
 
